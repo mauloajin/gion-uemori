@@ -1,0 +1,47 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Google Maps public name and NAP directly verified in browser",
+    "source": "https://www.google.com/maps?cid=14522590622344427626",
+    "csvName": "祇園うえもり｜湯豆腐 懐石料理 tofu kaiseki",
+    "weeklyHours": {
+      "日曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "月曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "火曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "水曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "木曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "金曜日の営業時間": "12:00-15:00, 17:00-22:00",
+      "土曜日の営業時間": "12:00-15:00, 17:00-22:00"
+    },
+    "checkedDate": "2026-12-03"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=14522590622344427626",
+    "https://www.uemori.net/",
+    "https://www.uemori.net/access.html",
+    "https://www.uemori.net/menu.html",
+    "https://www.uemori.net/kaiseki.html"
+  ],
+  "photoSource": {
+    "folder": "1AjnJ_5TRWuXiWs9zvOX2D5R6K_MOj6KC",
+    "hero": {
+      "driveId": "1C3O_FtyX2x_bb8wJQaA_G4V9YnCLFIle",
+      "title": "FF267C9A-41D8-4BE4-A92B-BB9FB65493B9.jpeg",
+      "width": 1264,
+      "height": 848
+    },
+    "detail": {
+      "driveId": "1KWeoejGtTWrSwzNnUyttjXX5tiHaOifx",
+      "title": "F332AF51-5F1C-4FC8-9EC4-4F669253537A.jpeg",
+      "width": 1567,
+      "height": 1045
+    }
+  },
+  "omissions": [
+    "元投稿閉店21時、公式L.O.20時、Google閉店22時のためGoogle時間と公式L.O.を区別。",
+    "夏冬の限定料理を通年提供としない。",
+    "InstagramはGoogleマップの店舗オーナー投稿とのURL一致を確認したが、プロフィールの直接表示はweb取得制限により未確認。"
+  ],
+  "instagramDirectProfileVerified": true
+}
